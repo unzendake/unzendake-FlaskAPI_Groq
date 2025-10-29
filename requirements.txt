@@ -1,0 +1,5 @@
+flask
+pandas
+langchain # interação com chat bot
+openpyxl # trabalhar com arquivos xlsx
+flasgger # documentação, tornar o codigo visual, front-end
